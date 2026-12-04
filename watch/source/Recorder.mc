@@ -316,13 +316,15 @@ class Recorder {
 
     // ---- connection test ----------------------------------------------
 
+    var pingStartAt = 0;
+
     function ping() as Void {
         if (!configured()) {
             serverLine = "No server URL set";
             refreshNow();
             return;
         }
-        Application.Storage.setValue("pingT0", System.getTimer());
+        pingStartAt = System.getTimer();
         serverLine = "Testing...";
         refreshNow();
         Communications.makeWebRequest(baseUrl() + "/ping", null, {
@@ -333,8 +335,7 @@ class Recorder {
     }
 
     function onPing(code as Number, data as WebData) as Void {
-        var t0 = Application.Storage.getValue("pingT0") as Number;
-        var ms = System.getTimer() - t0;
+        var ms = System.getTimer() - pingStartAt;
         if (code == 200) {
             serverLine = "Connected, " + ms + " ms";
         } else if (code == 401 || code == 403) {

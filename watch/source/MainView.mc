@@ -1,4 +1,3 @@
-import Toybox.Application;
 import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.System;
@@ -59,24 +58,26 @@ class MainView extends WatchUi.View {
             dc.setColor(room < 5 ? Graphics.COLOR_ORANGE : Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
             dc.drawText(cx, h * 3 / 10, small, room < 5 ? "Only ~" + room + " min of room" : "Room for ~" + room + " min", center);
 
+            // An error takes the sending line's place (it already says the
+            // note is safe), so the sending and server lines show only
+            // without one.
             var y = h / 2 + sh * 2 + 4;
-            if (rec.lastError.length() > 0) {
-                // The error takes the sending line's place (it already says
-                // the note is safe), top-anchored so a second line goes down.
-                dc.setColor(Graphics.COLOR_RED, Graphics.COLOR_TRANSPARENT);
-                dc.drawText(cx, y - sh / 2, small, rec.lastError, Graphics.TEXT_JUSTIFY_CENTER);
-                return;
-            } else if (p[0] > 0) {
-                dc.setColor(Graphics.COLOR_BLUE, Graphics.COLOR_TRANSPARENT);
-                dc.drawText(cx, y, small, "Sending " + p[0] + (p[0] == 1 ? " note" : " notes") + "...", center);
-            } else if (rec.serverLine.length() > 0) {
-                dc.setColor(Graphics.COLOR_GREEN, Graphics.COLOR_TRANSPARENT);
-                dc.drawText(cx, y, small, rec.serverLine, center);
+            if (rec.lastError.length() == 0) {
+                if (p[0] > 0) {
+                    dc.setColor(Graphics.COLOR_BLUE, Graphics.COLOR_TRANSPARENT);
+                    dc.drawText(cx, y, small, "Sending " + p[0] + (p[0] == 1 ? " note" : " notes") + "...", center);
+                } else if (rec.serverLine.length() > 0) {
+                    dc.setColor(Graphics.COLOR_GREEN, Graphics.COLOR_TRANSPARENT);
+                    dc.drawText(cx, y, small, rec.serverLine, center);
+                }
             }
         }
         if (rec.lastError.length() > 0) {
+            // Top-anchored so a second line goes down: below the hint while
+            // recording, in the sending line's place otherwise.
+            var ey = rec.recording ? h * 3 / 4 - sh / 2 : h / 2 + sh * 2 + 4 - sh / 2;
             dc.setColor(Graphics.COLOR_RED, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, h * 3 / 4, small, rec.lastError, center);
+            dc.drawText(cx, ey, small, rec.lastError, Graphics.TEXT_JUSTIFY_CENTER);
         }
     }
 }
