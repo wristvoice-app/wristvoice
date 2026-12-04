@@ -37,10 +37,13 @@ class MainView extends WatchUi.View {
             var bh = dc.getFontHeight(big);
             var clock = (secs / 60) + ":" + (secs % 60).format("%02d");
             var cw = dc.getTextWidthInPixels(clock, big);
+            // Centre the dot and the clock together: the dot (sh wide) sits
+            // sh/2 left of the clock, so the clock moves right by half of that.
+            var clockX = cx + sh * 3 / 4;
             dc.setColor(Graphics.COLOR_RED, Graphics.COLOR_TRANSPARENT);
-            dc.fillCircle(cx - cw / 2 - sh, h / 2, sh / 2);
+            dc.fillCircle(clockX - cw / 2 - sh, h / 2, sh / 2);
             dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(cx, h / 2, big, clock, center);
+            dc.drawText(clockX, h / 2, big, clock, center);
             dc.setColor(Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
             dc.drawText(cx, h / 2 + bh / 2 + sh, small, "STOP to save", center);
             if (room < 5) {
