@@ -11,7 +11,7 @@ or anything that speaks a three-request [protocol](PROTOCOL.md). Nothing goes to
   note (the phone link carries ~8 KB/s), and starts when you press STOP.
 - Recording works only while the app is on screen (a Garmin rule for the microphone).
 - Watches with Connect IQ 6.0.3 and a microphone: Forerunner 70/170/570/970, fēnix 8,
-  9 and E, Enduro 3/4, Venu 4/X1, vívoactive 6, MARQ Gen 3, D2 Mach 2, Approach S72
+  9 and E, Venu 4/X1, vívoactive 6, MARQ Gen 3, D2 Mach 2, Approach S72
   (full list in [store/listing.md](store/listing.md)). Tested on a Forerunner 970.
 
 WristVoice was extracted from the author's personal voice-notes setup and is used daily

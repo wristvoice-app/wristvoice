@@ -38,11 +38,11 @@ HOW IT WORKS:
   opens.
 
 SUPPORTED WATCHES:
-Approach S72 (43 and 47 mm), D2 Mach 2, D2 Mach 2 Pro, D2 Air X15, Enduro 3,
-Enduro 4, fenix 8 (43, 47 and 51 mm, Solar, Pro, MicroLED), fenix 9 (43, 47 and
-51 mm, Pro, Pro Solar), fenix E, Forerunner 70, Forerunner 170, Forerunner 170 Music,
-Forerunner 570 (42 and 47 mm), Forerunner 970, MARQ (Gen 3), quatix 8, quatix 8 Pro,
-tactix 8, Venu 4 (41 and 45 mm), Venu X1, vivoactive 6.
+Approach S72 (43 and 47 mm), D2 Mach 2, D2 Mach 2 Pro, D2 Air X15, fenix 8 (43, 47
+and 51 mm, Solar, Pro, MicroLED), fenix 9 (43, 47 and 51 mm, Pro, Pro Solar), fenix
+E, Forerunner 70, Forerunner 170, Forerunner 170 Music, Forerunner 570 (42 and 47
+mm), Forerunner 970, MARQ (Gen 3), quatix 8, quatix 8 Pro, tactix 8, Venu 4 (41 and
+45 mm), Venu X1, vivoactive 6.
 
 FREE AND OPEN SOURCE:
 Free, MIT licence, source code and setup guide at
@@ -72,7 +72,7 @@ WristVoice is an independent project, not affiliated with or endorsed by Garmin.
 
 ## Notes for whoever uploads
 
-- The device names above come from the Connect IQ SDK 9.3 device files for the 30
+- The device names above come from the Connect IQ SDK 9.3 device files for the 28
   products in `watch/manifest.xml`. If the manifest changes, update this list.
 - Only the Forerunner 970 has been tested on a real watch. The others are listed
   because their device API includes the microphone module (Toybox.Audio.Capture).

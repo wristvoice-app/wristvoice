@@ -13,6 +13,9 @@
 | round 260 (MIP) | fenix8solar47mm | ready, recording, sending, glance |
 | round 280 (MIP) | enduro3 | ready, recording, sending, glance |
 
+Enduro 3 is no longer in the product list; its screen (280 px, MIP) is the same as
+the fenix 8 Solar 51 mm and fenix 9 Pro Solar 51 mm, so its shots still cover them.
+
 The shots are cropped from simulator window captures, so they are slightly soft.
 "Saved" in green is where "Connected, ... ms" appears after Test connection.
 

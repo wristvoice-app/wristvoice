@@ -2,7 +2,9 @@
 <!-- Voice notes from the wrist to your own server. Products: every device in
      Connect IQ SDK 9.3 whose device API (Devices/<id>/<id>.api.debug.xml)
      includes the Toybox.Audio.Capture module, i.e. watches with a microphone
-     that apps may use. Checked 2026-12-04: exactly these 30. -->
+     that apps may use (checked 2026-12-04), except Enduro 3 and Enduro 4:
+     their SDK files list the module, but other sources disagree on a
+     microphone, so they are left out until one is confirmed. 28 products. -->
 <iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
     <iq:application id="e9778e2e64864e16ae0e5f415c0759c8" type="watch-app" name="@Strings.AppName"
         entry="VoiceApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="6.0.3">
@@ -11,8 +13,6 @@
             <iq:product id="approachs7247mm"/>
             <iq:product id="d2mach2"/>
             <iq:product id="d2mach2pro"/>
-            <iq:product id="enduro3"/>
-            <iq:product id="enduro4"/>
             <iq:product id="fenix843mm"/>
             <iq:product id="fenix847mm"/>
             <iq:product id="fenix8pro47mm"/>

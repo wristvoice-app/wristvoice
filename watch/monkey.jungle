@@ -2,8 +2,6 @@ project.manifest = manifest.xml
 
 # Launcher icons drawn at each device's own size (default 65x65 in resources/).
 approachs7243mm.resourcePath = $(approachs7243mm.resourcePath);resources-icon60
-enduro3.resourcePath = $(enduro3.resourcePath);resources-icon40
-enduro4.resourcePath = $(enduro4.resourcePath);resources-icon40
 fenix843mm.resourcePath = $(fenix843mm.resourcePath);resources-icon60
 fenix8solar47mm.resourcePath = $(fenix8solar47mm.resourcePath);resources-icon40
 fenix8solar51mm.resourcePath = $(fenix8solar51mm.resourcePath);resources-icon40
