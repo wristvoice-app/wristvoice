@@ -1,0 +1,24 @@
+# Secrets and keys
+.token
+.test-token
+*.der
+*.pem
+*.key
+.env
+.env.*
+# Recordings and transcripts
+notes/
+*.ogg
+*.txt
+!receiver/requirements*.txt
+# Build output
+watch/bin/
+watch/gen/
+*.prg
+*.iq
+*.debug.xml
+# Local tools
+.claude/
+.DS_Store
+__pycache__/
+watch/.build/

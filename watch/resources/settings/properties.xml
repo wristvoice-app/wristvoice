@@ -1,0 +1,10 @@
+<properties>
+    <!-- Set by the user in the Connect IQ app on the phone. Empty until then.
+         Must be a public https:// address; Garmin refuses plain http on a
+         real watch (the simulator accepts http://localhost). -->
+    <property id="serverUrl" type="string"></property>
+    <!-- Letters and digits only: the iOS Connect app rejects < > & \ -->
+    <property id="token" type="string"></property>
+    <!-- Developer self-test: record 10 s and send on launch (build.sh with the auto flag). -->
+    <property id="autoTest" type="boolean">false</property>
+</properties>
