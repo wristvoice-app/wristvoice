@@ -38,11 +38,11 @@ HOW IT WORKS:
   opens.
 
 SUPPORTED WATCHES:
-Approach S72 (43 and 47 mm), D2 Mach 2, D2 Mach 2 Pro, D2 Air X15, fenix 8 (43, 47
-and 51 mm, Solar, Pro, MicroLED), fenix 9 (43, 47 and 51 mm, Pro, Pro Solar), fenix
+Approach S72 (43 and 47 mm), D2 Mach 2, D2 Mach 2 Pro, D2 Air X15, fēnix 8 (43, 47
+and 51 mm, Solar, Pro, MicroLED), fēnix 9 (43, 47 and 51 mm, Pro, Pro Solar), fēnix
 E, Forerunner 70, Forerunner 170, Forerunner 170 Music, Forerunner 570 (42 and 47
 mm), Forerunner 970, MARQ (Gen 3), quatix 8, quatix 8 Pro, tactix 8, Venu 4 (41 and
-45 mm), Venu X1, vivoactive 6.
+45 mm), Venu X1, vívoactive 6.
 
 FREE AND OPEN SOURCE:
 Free, MIT licence, source code and setup guide at
@@ -68,7 +68,7 @@ WristVoice is an independent project, not affiliated with or endorsed by Garmin.
 
 - App icon: `store/icon-500-glass.png` (500 x 500)
 - Hero image: `store/hero-1440x720-glass.png` (1440 x 720)
-- Screenshots: `store/screenshots/` (see the README there if it is empty)
+- Screenshots: `store/screenshots/1-ready.png` to `4-glance.png` (454 x 454)
 
 ## Notes for whoever uploads
 
