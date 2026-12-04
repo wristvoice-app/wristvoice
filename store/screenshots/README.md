@@ -1,7 +1,6 @@
 # Store screenshots
 
-`1-ready.png`, `3-sending.png` and `4-glance.png` are from the Forerunner 970
-simulator. `2-recording.png` is still to do (see "Still to redo" below).
+`1-ready.png` to `4-glance.png` are from the Forerunner 970 simulator.
 `devices/` holds one set per screen size, used to check the layout:
 
 | Group | Device | Shots |
@@ -17,12 +16,14 @@ simulator. `2-recording.png` is still to do (see "Still to redo" below).
 The shots are cropped from simulator window captures, so they are slightly soft.
 "Saved" in green is where "Connected, ... ms" appears after Test connection.
 
-## Still to redo
+## Not captured
 
-- `2-recording.png` for the store, and the recording shots of fr57042mm, fenix843mm
-  and fr970: they were taken before the dot and clock were centred together.
-- fr57042mm ready and sending: the mouse pointer is in the picture.
-- The menu (hold UP) on any device: not captured.
+- The menu (hold UP), on any device: the simulator can't hold a button down
+  without taking over the whole screen.
+
+Tip: `bash watch/build.sh --auto --local <device>` records 10 s on launch and then
+sends, which gives the recording and sending screens without pressing anything. If
+the simulator kept older app settings, use File > Reset All App Data first.
 
 The captures below are how to make or replace them.
 
