@@ -46,24 +46,22 @@ class VoiceGlanceView extends WatchUi.GlanceView {
     function onUpdate(dc as Dc) as Void {
         var h = dc.getHeight();
         var left = Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER;
-        var r = h / 6;
-        var x = r * 2 + 12;
-        // Draw each line in the largest font that fits the width left after
-        // the dot. On round watches the screen edge also cuts into the
-        // glance's right end near the top of the screen, so keep a margin of
-        // a tenth of the width there.
+        // The system already shows the launcher icon next to the glance, so
+        // the glance is text only. Draw each line in the largest font that
+        // fits. On round watches the screen edge also cuts into the glance's
+        // right end near the top of the screen, so keep a margin of a tenth
+        // of the width there.
+        var x = h / 6;   // clear of the system's divider at the left edge
         var room = dc.getWidth() - x - 4;
         if (System.getDeviceSettings().screenShape == System.SCREEN_SHAPE_ROUND) {
             room -= dc.getWidth() / 10;
         }
-        dc.setColor(Graphics.COLOR_RED, Graphics.COLOR_TRANSPARENT);
-        dc.fillCircle(r + 2, h / 2, r);
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
         var title = "WristVoice";
         dc.drawText(x, h / 3, fitFont(dc, title, room), title, left);
         dc.setColor(Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
         var on = Application.Storage.getValue("recordOnOpen");
-        var hint = (on != null && (on as Boolean)) ? "START: record" : "START: open";
+        var hint = (on != null && (on as Boolean)) ? "Press START to record" : "Press START";
         dc.drawText(x, h * 2 / 3, fitFont(dc, hint, room), hint, left);
     }
 
