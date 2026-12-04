@@ -17,10 +17,6 @@ or anything that speaks a three-request [protocol](PROTOCOL.md). Nothing goes to
 WristVoice was extracted from the author's personal voice-notes setup and is used daily
 on a Forerunner 970.
 
-<!-- TODO: decide whether to say here that WristVoice was built with help from
-     Claude (an AI assistant), e.g. "Built with help from Claude." Delete this comment
-     either way. -->
-
 ## Try it in 10 minutes
 
 1. **Run the receiver** on any computer with Python 3. Make a random token once, then
