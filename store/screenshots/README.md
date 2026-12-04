@@ -25,15 +25,7 @@ In the simulator, save each one with **File > Save Screen Capture** into this fo
    microphone; allow it if macOS asks.
 3. `3-sending.png` (optional): right after STOP, while it says "Sending 1 note...".
 4. `4-glance.png`: the glance. The simulator may open the app in glance mode; to
-   switch, use **Settings > Glance Launch Mode**. Fix the cut-off glance text
-   first, see below.
+   switch, use **Settings > Glance Launch Mode**.
 
 Use the Forerunner 970 (454 x 454). One device is enough; the store shows the same
 shots for all.
-
-## Known issue to fix before capturing the glance
-
-On the Forerunner 970 simulator the glance text is cut off at the right edge:
-"WRISTVOICE" and "START to open" do not fit. `VoiceGlanceView` in
-`watch/source/VoiceApp.mc` draws them with `FONT_GLANCE` after the icon without
-checking the glance width.
