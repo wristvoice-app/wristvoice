@@ -72,7 +72,7 @@ sedprops() { sed "$@" "$PROPS" > "$PROPS.tmp" && mv "$PROPS.tmp" "$PROPS"; }
 
 # Fresh copy of the project sources.
 rm -rf "$WORK/project" && mkdir -p "$WORK/project"
-cp -R "$HERE/manifest.xml" "$HERE/monkey.jungle" "$HERE/source" "$HERE/resources" "$WORK/project/"
+cp -R "$HERE/manifest.xml" "$HERE/monkey.jungle" "$HERE/source" "$HERE"/resources* "$WORK/project/"
 
 # Flags:
 #   --auto   developer self-test: record 10 s and send on launch
