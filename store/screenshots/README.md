@@ -1,7 +1,30 @@
 # Store screenshots
 
-Not captured yet: the simulator's save dialog can't be driven without taking over
-the whole screen. Capture these by hand.
+`1-ready.png`, `3-sending.png` and `4-glance.png` are from the Forerunner 970
+simulator. `2-recording.png` is still to do (see "Still to redo" below).
+`devices/` holds one set per screen size, used to check the layout:
+
+| Group | Device | Shots |
+|---|---|---|
+| round 390 (AMOLED) | fr57042mm | ready, recording, sending, glance |
+| round 416 (AMOLED) | fenix843mm | ready, recording, sending, glance |
+| 448 x 486 (AMOLED) | venux1 | ready, recording, sending, glance |
+| round 454 (AMOLED) | fr970 | ready, recording, sending, glance, error |
+| round 466 (AMOLED) | fenix9pro51mm | ready, recording, sending, glance |
+| round 260 (MIP) | fenix8solar47mm | ready, recording, sending, glance |
+| round 280 (MIP) | enduro3 | ready, recording, sending, glance |
+
+The shots are cropped from simulator window captures, so they are slightly soft.
+"Saved" in green is where "Connected, ... ms" appears after Test connection.
+
+## Still to redo
+
+- `2-recording.png` for the store, and the recording shots of fr57042mm, fenix843mm
+  and fr970: they were taken before the dot and clock were centred together.
+- fr57042mm ready and sending: the mouse pointer is in the picture.
+- The menu (hold UP) on any device: not captured.
+
+The captures below are how to make or replace them.
 
 ## Setup
 
