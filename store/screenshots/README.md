@@ -11,8 +11,8 @@ bash watch/build.sh --local fr970
 "$(cat ~/Library/Application\ Support/Garmin/ConnectIQ/current-sdk.cfg)/bin/monkeydo" watch/bin/voice-fr970.prg fr970
 ```
 
-For a connected look, also run the receiver locally with token `dev`:
-`RECEIVER_TOKEN=dev python3 receiver/receiver.py`.
+For a connected look, also run the receiver locally with the same dev token
+that `--local` writes into the app: `RECEIVER_TOKEN=devtoken00000000 python3 receiver/receiver.py`.
 
 In the simulator, save each one with **File > Save Screen Capture** into this folder.
 

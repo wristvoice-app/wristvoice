@@ -76,7 +76,7 @@ cp -R "$HERE/manifest.xml" "$HERE/monkey.jungle" "$HERE/source" "$HERE"/resource
 
 # Flags:
 #   --auto   developer self-test: record 10 s and send on launch
-#   --local  simulator settings: http://localhost:8787, token "dev"
+#   --local  simulator settings: http://localhost:8787, token "devtoken00000000"
 #   --server URL  wrist-test build: that https URL and the token from ../.test-token
 #                 written in (sideloaded apps can't use phone settings)
 PROPS="$WORK/project/resources/settings/properties.xml"
@@ -92,7 +92,7 @@ while [ $# -gt 0 ]; do
       sedprops -e "s#<property id=\"serverUrl\" type=\"string\">#&${URL%/}#" -e "s#<property id=\"token\" type=\"string\">#&${TOKEN}#"
       echo "wrist-test build for ${URL%/} (token from .test-token)" ;;
     --auto) sedprops -e 's#<property id="autoTest" type="boolean">false#<property id="autoTest" type="boolean">true#'; echo "self-test build" ;;
-    --local) sedprops -e 's#<property id="serverUrl" type="string">#&http://localhost:8787#' -e 's#<property id="token" type="string">#&dev#'; echo "local simulator settings" ;;
+    --local) sedprops -e 's#<property id="serverUrl" type="string">#&http://localhost:8787#' -e 's#<property id="token" type="string">#&devtoken00000000#'; echo "local simulator settings" ;;
     *) break ;;
   esac
   shift
