@@ -17,6 +17,9 @@ Enduro 3 is no longer in the product list; its screen (280 px, MIP) is the same 
 the fenix 8 Solar 51 mm and fenix 9 Pro Solar 51 mm, so its shots still cover them.
 
 The shots are cropped from simulator window captures, so they are slightly soft.
+`4-glance.png` moves the glance from the top of the screen, where the simulator
+draws it and the round edge cuts the icon, to the middle, where a real Forerunner 970
+shows the selected glance; the icon there is the app's own 65 px launcher icon file.
 "Saved" in green is where "Connected, ... ms" appears after Test connection.
 
 ## Not captured
