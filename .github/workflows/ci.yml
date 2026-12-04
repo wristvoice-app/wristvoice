@@ -1,0 +1,46 @@
+name: CI
+
+# The watch app is not built here: that needs the Garmin Connect IQ SDK, which
+# is downloaded through Garmin's SDK Manager under Garmin's licence (not
+# redistributable here), and a developer signing key, which must stay private.
+# Build it locally with watch/build.sh.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  receiver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Make a short Ogg/Opus test clip
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -hide_banner -loglevel error -f lavfi -i "sine=frequency=440:duration=3" \
+            -ac 1 -ar 16000 -c:a libopus -b:a 24k "$RUNNER_TEMP/clip.ogg"
+
+      - name: Receiver end-to-end test
+        run: python3 receiver/test_receiver.py "$RUNNER_TEMP/clip.ogg"
+
+      - name: Receiver Docker image saves a note
+        run: |
+          docker build -t voice-receiver receiver
+          TOKEN=$(openssl rand -hex 16)
+          docker run -d --name rx -p 127.0.0.1:8787:8787 -e RECEIVER_TOKEN=$TOKEN \
+            -v voice-notes:/notes voice-receiver
+          sleep 2
+          RECEIVER_TEST_URL=http://127.0.0.1:8787 RECEIVER_TEST_TOKEN=$TOKEN \
+            python3 receiver/test_receiver.py "$RUNNER_TEMP/clip.ogg"
+          docker exec rx sh -c 'ls -l /notes/*.ogg'
